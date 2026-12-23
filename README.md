@@ -12,4 +12,4 @@ If you want to draw fluid architectures - https://boxwire.gitreset.dev/
 
 If you want to analyze trajectories yourself - https://unroll.kushaldhakla.com/
 
-If you want to work alongside best OSS contributors and Kaggle GrandMasters then share me your work or profile at kush@datacurve.ai
+If you want to work alongside best OSS contributors and Kaggle GrandMasters then share me your work or profile at kushchoudhary1110@gmail.com
